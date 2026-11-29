@@ -1,4 +1,11 @@
-# Unfinished Tales — 糖果屋冒險
+# 未完的童話：糖果屋冒險
+
+正式版本 **v0.23.1**。遊戲：[index.html](https://larinastudy01-lab.github.io/unfinished-tales-play/index.html)；遊戲題庫管理：[admin.html](https://larinastudy01-lab.github.io/unfinished-tales-play/admin.html)。
+
+此儲存庫僅發布網站產物；管理入口位於遊戲右上角「⋯」。來源版本：dc3951704046df53884e4c8627bb6251d7a219bf。全部375項模型／合約、168項Chrome與4項正式建置管理測試通過；1項原有正式寫入測試維持略過。正式產物桌機與320px手機各完整通關、20個唯一事件，使用隔離後端。Apps Script與正式Sheets未修改。
+
+## 歷史發布紀錄
+
 
 [正式試玩](https://larinastudy01-lab.github.io/unfinished-tales-play/)
 
