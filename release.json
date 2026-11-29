@@ -1,27 +1,74 @@
 {
-  "version": "0.22.2",
-  "sourceCommit": "9664a29e24e3e4951124717e11562ed1e00c5e8d",
-  "builtAt": "2026-11-27T15:47:23.997Z",
+  "version": "0.23.0",
+  "sourceCommit": "16b95690af3b31eaed530ed9d04949c0f6094049",
+  "originalCandidateCommit": "895ae247bdd3ff1f13c7e8a10fb7449ad20e3988",
+  "validatedSourceCommit": "16b95690af3b31eaed530ed9d04949c0f6094049",
+  "builtAt": "2026-11-29T13:55:48.390Z",
   "validation": {
-    "model": 346,
-    "browserCases": 6,
-    "formalCategories": 55,
-    "exactBuildFiles": 194,
-    "exactBuildBytes": 30396410,
-    "unchangedStaticFiles": 191,
-    "publicSceneMeasurements": 132,
-    "publicAudioSamples": 24
+    "at": "2026-11-29T13:55:48.389Z",
+    "sourceCommit": "16b95690af3b31eaed530ed9d04949c0f6094049",
+    "models": {
+      "tests": 357,
+      "pass": 357,
+      "fail": 0,
+      "skipped": 0
+    },
+    "contracts": {
+      "tests": 32,
+      "pass": 32,
+      "fail": 0,
+      "skipped": 0,
+      "includedInModels": true
+    },
+    "candidateChrome": {
+      "passed": 161,
+      "failed": 0,
+      "skipped": 1,
+      "flaky": 0
+    },
+    "productionAdmin": {
+      "passed": 4,
+      "failed": 0,
+      "skipped": 0
+    },
+    "routes": [
+      {
+        "label": "encoding-compiled-route",
+        "events": 20,
+        "productionSheetWrites": 0
+      },
+      {
+        "label": "encoding-compiled-max-route",
+        "events": 20,
+        "productionSheetWrites": 0
+      }
+    ],
+    "frontendByteIdenticalTo": "895ae247bdd3ff1f13c7e8a10fb7449ad20e3988",
+    "buildFiles": 199,
+    "preservedArtAudioAndEngine": 184,
+    "newRegressions": 0,
+    "unclassifiedFailures": 0,
+    "releaseReady": true,
+    "productionWrites": 0,
+    "productionLogins": 0,
+    "published": false,
+    "liveReadOnly": {
+      "passed": true,
+      "bankVersion": "2408ee726722c6e8",
+      "questionCount": 8
+    },
+    "backendHashes": {
+      "apps-script/Code.gs": "4319466c48b013ff5c465b48ce564ba3369881f4a2a9e5c3c85d0946ab6f5c9b",
+      "apps-script/Questions.gs": "1ec9bd5428b00fd15468f0bf19c7bd2a51ba037718e461522b6071ea35f91da5",
+      "apps-script/Teacher.gs": "dc08f5ad3e8711db925d4bfee3142375dd9886e41e4264f599d5bb54405e9878"
+    }
   },
-  "validationScope": "346 model/contract tests; typecheck and exact committed build. Six local Chrome fault/recovery cases include actual browser offline, full offline gameplay, real 20-second POST deadline and committed response loss; replay inserted zero in unchanged Code.gs in-memory sheets. Anonymous public artifact completed the original full adventure with 20 unique test events sent only to the local VM; no formal Sheets writes. Public Windows Chrome desktop/tablet/phone emulation: 132 before/after cold/warm scene measurements, zero load failures; 24 MP3 readiness probes. Some cold scene entries still exceed 2 seconds. 191 art/audio/CSS/Phaser files unchanged. Apps Script/API URL/schema unchanged. The reported 17.65% error rate remains unattributed without failed execution logs.",
-  "features": [
-    "Right-sized transparent WebP and padded actor atlases; all source originals and original animation timing retained",
-    "Shared URL/Promise/decode cache with foreground priority, adaptive concurrency, scene references, warm LRU and finite load/decode/scene deadlines",
-    "Independent title, current/next comic, floor and room dependencies with predictive next-scene loading",
-    "Removed every bottom virtual-control container, its hit areas and reserved layout space; original keyboard/gamepad and puzzle gestures preserved",
-    "Existing gameplay, collisions, co-op, audio, art categories 1–55 and story preserved",
-    "Non-blocking validated GAS bank and persistent acknowledged event queue; live backend validation remains pending"
-  ],
   "files": [
+    {
+      "file": "admin.html",
+      "bytes": 3901,
+      "sha256": "a2c016719f9884a84ee2e4d6adc3bdb473d4606c3da623233e9930e77c6a7d36"
+    },
     {
       "file": "assets/006e322152c00ab24ca8613d-BIofKTwm.webp",
       "bytes": 30442,
@@ -558,6 +605,16 @@
       "sha256": "ab5da696871f045885fbde68a6af8693663baef1fcda330d6bb496273b99514f"
     },
     {
+      "file": "assets/admin-C8SKC_So.js",
+      "bytes": 6948,
+      "sha256": "9c304088b19643c4f24cdd5b70af034448cafb9e73dc830bf48a3acadd70c8be"
+    },
+    {
+      "file": "assets/admin-CYF7Iph7.css",
+      "bytes": 3985,
+      "sha256": "9ffec26de533eba7795b7fa47c25c479ffc2e7078c52b0809cd16529210b2469"
+    },
+    {
       "file": "assets/attic_runner-BxfxCjsK.mp3",
       "bytes": 960932,
       "sha256": "aeb478d1dc8c71a6325810921b043d27beab91c77749792158ebbbce9d1a3c32"
@@ -858,6 +915,16 @@
       "sha256": "ff609b25342963f32f1c706871905d0a0beacdfa0db050553f046b4422dc64ee"
     },
     {
+      "file": "assets/game-BGf9y-zN.js",
+      "bytes": 26809,
+      "sha256": "258e249eea3fed8cbba7940e1808d1d709e0f8ce4696c531b0f890e010f77215"
+    },
+    {
+      "file": "assets/game-DbDZGp4F.css",
+      "bytes": 93656,
+      "sha256": "94debb37c3466e404a7fd2a122ffddb3ec1c39b22958d1d2ba452f5e8b707992"
+    },
+    {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
       "bytes": 1536879,
       "sha256": "6f12961c189d5229f5a3a820f3925a9b42978e46b51a81b116a72a9dd6bd429e"
@@ -873,19 +940,14 @@
       "sha256": "9bfef6c3925ee5ac84dbd4d411a43be7ea4d6b296bd5773fd0536c30069b3981"
     },
     {
-      "file": "assets/index-CB6i1gta.css",
-      "bytes": 93138,
-      "sha256": "fd1798afde7a7157eb6191d80309733629442474339115ba173ade5193fb52b3"
-    },
-    {
-      "file": "assets/index-CbWQWQyJ.js",
-      "bytes": 31564,
-      "sha256": "13de60818a8cd58e6c88796c0ba43d615094e91263f7c4043b793960f81aa1e9"
-    },
-    {
       "file": "assets/kitchen_puzzle-DkA1XWiK.mp3",
       "bytes": 1098022,
       "sha256": "d4f8654e2f3ac56f57a030cc281beb81adbb8c15089720cf602fb8088e709b45"
+    },
+    {
+      "file": "assets/learning-client-CVqTvGy4.js",
+      "bytes": 9769,
+      "sha256": "159316a99a24687ac938c8952b422e058c5a555704b615f068267bdda5621091"
     },
     {
       "file": "assets/living_room-C7IT9lNp.mp3",
@@ -908,9 +970,9 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-AtiEMGGc.js",
-      "bytes": 347858,
-      "sha256": "f9f4ff5e42df240cb76e275152b80f276887470cc7cd853f044464e6fd9368b4"
+      "file": "assets/runtime-CQsMPa8C.js",
+      "bytes": 338193,
+      "sha256": "95d47d115418bf5cb9df63c021a2da5db5e871713b4e042e2980cfc524c62aa1"
     },
     {
       "file": "assets/storage_puzzle-uFt88fap.mp3",
@@ -921,6 +983,11 @@
       "file": "assets/theme-C-L37ZZF.mp3",
       "bytes": 1518381,
       "sha256": "a9d65200ca57afea0a0ed7eb03349cd9e4f98b8c41450cac9631e24bcef358e2"
+    },
+    {
+      "file": "assets/title-assets-CrZiaufw.js",
+      "bytes": 4929,
+      "sha256": "333822ab7c7b72afee5c9e9a997fce3bb7a24cf1205f100e6614c9e28994a68a"
     },
     {
       "file": "assets/title-background-desktop-efbca4a87cfde9981acfd0ac-DXWYGgpl.webp",
@@ -989,28 +1056,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 2134,
-      "sha256": "ed1524a11665b9ba5d462e9db749b09b0465b12e231780f268b3b4aa64eda852"
+      "bytes": 2242,
+      "sha256": "b3dcc653b9dc6566323fe03685afeaaadcda96642886e7052654fbc730fa5b31"
     }
-  ],
-  "acceptance": {
-    "at": "2026-11-27T16:00:44.531Z",
-    "passed": true,
-    "version": "0.22.2",
-    "sourceCommit": "9664a29e24e3e4951124717e11562ed1e00c5e8d",
-    "publicCommit": "dfa181b611f17a963a93490b466894f162eabd44",
-    "pagesRun": 46028166532,
-    "modelTests": 346,
-    "localChromeCases": 6,
-    "publicMeasuredScenes": 132,
-    "publicOriginalInputEvents": 20,
-    "publicAudioSamples": 24,
-    "actualBrowserOffline": true,
-    "unchangedStaticFiles": 191,
-    "committedLostResponseReplayInserted": 0,
-    "appsScriptModified": false,
-    "productionSheetsWrites": 0,
-    "errorRate1765Resolved": false,
-    "qaSourceCommit": "3e07165d0af2462c88f35540245f6d1e4eb7ebdf"
-  }
+  ]
 }

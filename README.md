@@ -2,6 +2,14 @@
 
 [正式試玩](https://larinastudy01-lab.github.io/unfinished-tales-play/)
 
+## 0.23.0：遊戲題庫管理
+
+新增獨立 [遊戲管理端](https://larinastudy01-lab.github.io/unfinished-tales-play/admin.html)，可登入、讀取及編輯既有題目，儲存後重新讀取確認。原遊戲、素材、音效、存檔、離線補送及事件防重保留。
+
+程式來源 `16b95690af3b31eaed530ed9d04949c0f6094049`，原候選 `895ae247bdd3ff1f13c7e8a10fb7449ad20e3988`；前端 199 檔位元組相同，後端補強 UTF-8 驗證雜湊與舊題庫答案版本相容。完整模型／合約 357 通過；完整 Chrome 161 通過、0 失敗、1 項原有正式寫入案例略過；正式建置管理頁 4 通過；兩條隔離完整通關各有 20 個唯一事件。
+
+原正式 API 的 health、questions、stats 與未授權保護讀取已通過無寫入驗收。管理憑證由持有人自行輸入；正式 Sheets Create／Update 驗收另案確認，這次未執行。公開部署僅包含建置產物與 release.json，不包含後端管理憑證或 Script Properties 的值。
+
 ## 0.22.2：背景資料同步韌性修正與驗收
 
 API 逾時與失敗不阻塞遊戲。暫時性 POST 最多三次，永久錯誤停止重送並保留本機紀錄；補送沿用事件 ID。重試用完後重新整理可再嘗試。保留原資料格式、200 筆待送上限、全部美術音效、玩法與介面。

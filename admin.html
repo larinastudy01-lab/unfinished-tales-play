@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5ecdd">
+  <meta name="description" content="未完的童話：糖果屋冒險，遊戲題庫管理。">
+  <title>遊戲題庫管理｜未完的童話</title>
+  <link rel="icon" type="image/png" href="./assets/icon-64-Dd-BA6aE.png">
+  <script type="module" crossorigin src="./assets/admin-C8SKC_So.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/title-assets-CrZiaufw.js">
+  <link rel="modulepreload" crossorigin href="./assets/learning-client-CVqTvGy4.js">
+  <link rel="stylesheet" crossorigin href="./assets/admin-CYF7Iph7.css">
+</head>
+<body>
+  <main class="admin-shell">
+    <header class="admin-header">
+      <div><p class="book-label">未完的童話：糖果屋冒險</p><h1>遊戲題庫管理</h1></div>
+      <a class="back-link" href="./index.html">返回遊戲首頁</a>
+    </header>
+    <p id="admin-status" class="status" role="status" aria-live="polite"></p>
+    <section id="login-panel" class="paper login-paper" aria-labelledby="login-title">
+      <h2 id="login-title">遊戲管理員登入</h2>
+      <p>登入後可調整題目內容與答案，維護冒險中的知識題目。</p>
+      <form id="admin-login" method="post">
+        <fieldset id="login-fields" disabled>
+        <label for="admin-name">遊戲管理員帳號</label><input id="admin-name" name="username" autocomplete="username" maxlength="80" required>
+        <label for="admin-key">管理密碼</label><input id="admin-key" name="password" type="password" autocomplete="current-password" maxlength="256" required>
+        <button type="submit">登入題庫</button>
+        </fieldset>
+      </form>
+      <noscript>請啟用 JavaScript 後使用遊戲管理員登入。</noscript>
+    </section>
+    <section id="bank-panel" hidden aria-label="題庫管理">
+      <div class="bank-toolbar"><p id="bank-summary"></p><div><button id="reload-bank" class="secondary" type="button">重新讀取</button><button id="admin-logout" class="text-button" type="button">登出</button></div></div>
+      <div class="bank-layout">
+        <section class="paper question-list" aria-labelledby="list-title"><h2 id="list-title">現有題目</h2><ol id="question-list"></ol></section>
+        <section class="paper editor" aria-labelledby="editor-title">
+          <h2 id="editor-title">編輯題目</h2><p id="editor-hint">請先選擇左側題目。</p>
+          <form id="question-editor" hidden>
+            <p class="question-id">題目 ID：<strong id="question-id"></strong><span id="question-state"></span></p>
+            <label for="question-text">題幹 <span>最多 180 字</span></label><textarea id="question-text" rows="3" maxlength="180" required></textarea>
+            <label for="option-a">選項 A（最多 15 字）</label><input id="option-a" maxlength="15" required>
+            <label for="option-b">選項 B（最多 15 字）</label><input id="option-b" maxlength="15" required>
+            <label for="option-c">選項 C（最多 15 字）</label><input id="option-c" maxlength="15" required>
+            <label for="correct-answer">正確答案</label><select id="correct-answer" required><option value="0">A</option><option value="1">B</option><option value="2">C</option></select>
+            <p class="edit-note">儲存後會重新讀取確認。新局次使用更新後的題目，進行中的遊戲保留原題庫。</p>
+            <div class="editor-actions"><button id="save-question" type="submit">儲存修改</button><button id="cancel-edit" class="secondary" type="button">取消編輯</button></div>
+          </form>
+        </section>
+      </div>
+    </section>
+    <footer>檢視冒險題庫，調整知識題目的文字、選項與答案。</footer>
+  </main>
+</body>
+</html>
