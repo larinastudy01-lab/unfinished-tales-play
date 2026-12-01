@@ -1,47 +1,256 @@
 {
-  "version": "0.24.1",
-  "title": "Automatic badges and witch keepsake ending",
-  "sourceCommit": "68c9bc52b8213aa1f443770c32136de95f5d7a8d",
-  "builtAt": "2026-12-01T14:50:15.660Z",
+  "version": "0.24.2",
+  "title": "Second-floor hearts, answer entrances and chase failure fix",
+  "sourceCommit": "43a7c7c59290805029bca760c3e9030060acb9cd",
+  "builtAt": "2026-12-01T15:56:06.430Z",
   "validation": {
     "releaseReady": true,
     "models": {
-      "passed": 393,
+      "passed": 405,
       "failed": 0
     },
-    "chrome": {
-      "passed": 6,
+    "keyboard": {
+      "passed": 10,
       "failed": 0,
-      "skipped": 0
-    },
-    "routes": [
-      {
-        "name": "compiled-route",
-        "events": 20,
-        "runtime": {
-          "url": "http://127.0.0.1:49196/unfinished-tales-play/assets/runtime-CGQ8tMcu.js",
-          "sha256": "82a1dbd9fe12acde5ec7f847066b460cde8641805ccded0c6edc305bf071c691",
-          "readOnlyObserver": true
+      "ordinaryInputsOnly": true,
+      "stateMutation": false,
+      "routes": [
+        {
+          "name": "all-gretel",
+          "health": 3,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q7",
+            "serial": 8,
+            "wanted": 2,
+            "correct": 2,
+            "healthBefore": 3,
+            "selected": 2,
+            "status": "correct",
+            "healthAfter": 3,
+            "remaining": 1.2639999999999985,
+            "groundedAtLock": true
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
         },
-        "keepsakeVerified": true
-      },
-      {
-        "name": "compiled-max-route",
-        "events": 20,
-        "runtime": {
-          "url": "http://127.0.0.1:53157/unfinished-tales-play/assets/runtime-CGQ8tMcu.js",
-          "sha256": "82a1dbd9fe12acde5ec7f847066b460cde8641805ccded0c6edc305bf071c691",
-          "readOnlyObserver": true
+        {
+          "name": "all-hansel",
+          "health": 3,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q5",
+            "serial": 8,
+            "wanted": 2,
+            "correct": 2,
+            "healthBefore": 3,
+            "selected": 2,
+            "status": "correct",
+            "healthAfter": 3,
+            "remaining": 1.2639999999999985,
+            "groundedAtLock": true
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
         },
-        "keepsakeVerified": true
-      }
-    ],
-    "backendUnchanged": true,
-    "backendHashes": {
-      "Code.gs": "4319466c48b013ff5c465b48ce564ba3369881f4a2a9e5c3c85d0946ab6f5c9b",
-      "Questions.gs": "1ec9bd5428b00fd15468f0bf19c7bd2a51ba037718e461522b6071ea35f91da5",
-      "Teacher.gs": "dc08f5ad3e8711db925d4bfee3142375dd9886e41e4264f599d5bb54405e9878"
+        {
+          "name": "wrong1-hansel",
+          "health": 2,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q6",
+            "serial": 8,
+            "wanted": 0,
+            "correct": 0,
+            "healthBefore": 2,
+            "selected": 0,
+            "status": "correct",
+            "healthAfter": 2,
+            "remaining": 1.2559999999999985,
+            "groundedAtLock": true
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
+        },
+        {
+          "name": "wrong2-gretel",
+          "health": 1,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q7",
+            "serial": 8,
+            "wanted": 2,
+            "correct": 2,
+            "healthBefore": 1,
+            "selected": 2,
+            "status": "correct",
+            "healthAfter": 1,
+            "remaining": 1.2639999999999985,
+            "groundedAtLock": true
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
+        },
+        {
+          "name": "upper-hansel",
+          "health": 2,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q5",
+            "serial": 8,
+            "wanted": 0,
+            "correct": 2,
+            "healthBefore": 3,
+            "selected": 0,
+            "status": "wrong",
+            "healthAfter": 2,
+            "remaining": 1.2639999999999985,
+            "groundedAtLock": true
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
+        },
+        {
+          "name": "middle-gretel",
+          "health": 2,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q8",
+            "serial": 8,
+            "wanted": 1,
+            "correct": 0,
+            "healthBefore": 3,
+            "selected": 1,
+            "status": "wrong",
+            "healthAfter": 2,
+            "remaining": 1.2639999999999985,
+            "groundedAtLock": true
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
+        },
+        {
+          "name": "lower-hansel",
+          "health": 3,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q1",
+            "serial": 8,
+            "wanted": 2,
+            "correct": 2,
+            "healthBefore": 3,
+            "selected": 2,
+            "status": "correct",
+            "healthAfter": 3,
+            "remaining": 1.2559999999999985,
+            "groundedAtLock": true
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
+        },
+        {
+          "name": "timeout-gretel",
+          "health": 2,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q8",
+            "serial": 8,
+            "wanted": null,
+            "correct": 0,
+            "healthBefore": 3,
+            "selected": null,
+            "status": "timeout",
+            "healthAfter": 2,
+            "remaining": 0,
+            "groundedAtLock": true
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
+        },
+        {
+          "name": "air-hansel",
+          "health": 3,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q8",
+            "serial": 8,
+            "wanted": 0,
+            "correct": 0,
+            "healthBefore": 3,
+            "selected": 0,
+            "status": "correct",
+            "healthAfter": 3,
+            "remaining": 1.2559999999999985,
+            "groundedAtLock": false
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
+        },
+        {
+          "name": "air-gretel",
+          "health": 3,
+          "answers": 8,
+          "final": {
+            "index": 7,
+            "id": "q4",
+            "serial": 8,
+            "wanted": 1,
+            "correct": 1,
+            "healthBefore": 3,
+            "selected": 1,
+            "status": "correct",
+            "healthAfter": 3,
+            "remaining": 1.2639999999999985,
+            "groundedAtLock": false
+          },
+          "runtime": {
+            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
+            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
+            "readOnlyObserver": true
+          }
+        }
+      ]
     },
+    "oldThreeHeartDeathReproduced": true,
+    "devFailureReasonVerified": true,
+    "protectedSourceFiles": 783,
+    "firstFloorBadgesEndingAndBackendUnchanged": true,
     "originalSignature": {
       "file": "assets/sign-Fqq3Fxhf.webp",
       "bytes": 2877860,
@@ -906,9 +1115,9 @@
       "sha256": "3ecd3018631e9ee93055817e4c48ff1309ddbacfab09d9242cb3cc0a6d4ca9a9"
     },
     {
-      "file": "assets/game-DjLewKMW.js",
+      "file": "assets/game-COqR89yQ.js",
       "bytes": 26744,
-      "sha256": "0a4a9dbbf6042c2a2a39fc1f46605363de95c781aa95eff4d98829bbb13a03a9"
+      "sha256": "0f92d1582511607eba4d4b5af8b00cdcac60dd5f4ddb28183f8bd7cb37136d84"
     },
     {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
@@ -956,9 +1165,9 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-CGQ8tMcu.js",
-      "bytes": 368080,
-      "sha256": "82a1dbd9fe12acde5ec7f847066b460cde8641805ccded0c6edc305bf071c691"
+      "file": "assets/runtime-u0z-oLNT.js",
+      "bytes": 371313,
+      "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97"
     },
     {
       "file": "assets/sign-Fqq3Fxhf.webp",
@@ -1048,7 +1257,7 @@
     {
       "file": "index.html",
       "bytes": 2294,
-      "sha256": "b5fa8933b3929d551ce30a8d049a5eb14e7be4c1b9237fcf2e93e83f246cddca"
+      "sha256": "7ef18be0b21e63b71f4574cd47191b93497d5506ef798beecb3122e8b91402a4"
     }
   ]
 }
