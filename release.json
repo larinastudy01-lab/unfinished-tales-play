@@ -1,37 +1,21 @@
 {
-  "version": "0.24.3",
-  "title": "Original opening movie before the existing title and story",
-  "sourceCommit": "eece65b6a5078176f0ccc7ef5bda75c52d51fbaf",
-  "builtAt": "2026-12-01T16:23:26.172Z",
+  "version": "0.24.4",
+  "sourceCommit": "b125ce9b82cd94555fa3b890c77d1b12c067d354",
+  "builtAt": "2026-12-01T16:51:03.697Z",
+  "title": "Shared menu and fullscreen sizing",
   "validation": {
     "releaseReady": true,
-    "chrome": {
-      "passed": 10,
-      "failed": 0,
-      "skipped": 0
+    "viewportChecks": 7,
+    "buttons": {
+      "desktop": 60,
+      "mobile": 48,
+      "icon": 34,
+      "gap": 12,
+      "top": 12,
+      "right": 12
     },
-    "audioAndInterfaceModels": {
-      "passed": 64,
-      "failed": 0
-    },
-    "compiledStartupProfiles": {
-      "passed": 3,
-      "failed": 0,
-      "ordinaryInputsOnly": true
-    },
-    "naturalFullPlayback": true,
-    "originalAudioDecoded": true,
-    "movie": {
-      "source": "src/assest/movie.mp4",
-      "built": "assets/movie-Dctop9_X.mp4",
-      "bytes": 10459724,
-      "sha256": "b2f256ce54fcdb0dc27baab57777738e8e6f075f2b69c66acb658dbf91ff0969",
-      "originalBytesPreserved": true
-    },
-    "protectedSourceFiles": 784,
-    "unchangedBuiltFiles": 196,
-    "originalSetupLevelsBadgesEndingAndBackendUnchanged": true,
-    "pendingToolbarSizeChangeExcluded": true,
+    "quizHeadingUnchanged": true,
+    "gameplayBadgesEndingAudioAndBackendUnchanged": true,
     "productionSheetWrites": 0
   },
   "files": [
@@ -886,14 +870,14 @@
       "sha256": "ff609b25342963f32f1c706871905d0a0beacdfa0db050553f046b4422dc64ee"
     },
     {
-      "file": "assets/game-BIo2BlLG.js",
-      "bytes": 30484,
-      "sha256": "2e07f94162e9fe3f496cdb8f39b74da5cddd4978fb9ba5a20e4c360e8c579a73"
+      "file": "assets/game-CYZY-eJ6.css",
+      "bytes": 112219,
+      "sha256": "41ff7f1339ebe4a3425d9c800d4e1ad66865bd66ca7fef5f9cc134a6e1bdac7c"
     },
     {
-      "file": "assets/game-DhWt7hmw.css",
-      "bytes": 111639,
-      "sha256": "b8df659a65161e1082df43c3ec823b809bc7330786e4dbfec8da9d56beb1c342"
+      "file": "assets/game-DrFzkKMH.js",
+      "bytes": 30484,
+      "sha256": "babd8644af106883822bf2b53151bf3a58bf46f6e3779f3a9e58acf602636eab"
     },
     {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
@@ -946,9 +930,9 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-BmDwvCb6.js",
+      "file": "assets/runtime-DQxpQFLk.js",
       "bytes": 371397,
-      "sha256": "ee41b8a5d55ebe76aad8c1d4945e2488c69460064c5277d4ecf9eb7eeb5443e9"
+      "sha256": "b24150169f351a2ad0e9a16d4da053fe0eee729c34aeb7ddbaecd64f3aade9f6"
     },
     {
       "file": "assets/sign-Fqq3Fxhf.webp",
@@ -1038,7 +1022,7 @@
     {
       "file": "index.html",
       "bytes": 2315,
-      "sha256": "6d6539a3ddd37465bd095154b8f1951dd1baed9c71d5fb0dc0a6e78d336b1892"
+      "sha256": "1395233a835abbbf81268c872ca00131005e9caa4b5d84fa5a0458f143bb5886"
     }
   ]
 }
