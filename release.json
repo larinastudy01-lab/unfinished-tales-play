@@ -1,81 +1,70 @@
 {
-  "version": "0.23.1",
-  "sourceCommit": "dc3951704046df53884e4c8627bb6251d7a219bf",
-  "baseline": {
-    "version": "0.23.0",
-    "sourceCommit": "16b95690af3b31eaed530ed9d04949c0f6094049",
-    "publicCommit": "17cf997bd56e991cb9bd15844adf6acecc864864"
-  },
-  "builtAt": "2026-11-29T17:05:25.154Z",
+  "version": "0.24.0",
+  "title": "First Floor Puzzle & Environment Overhaul",
+  "sourceCommit": "4c1c8e53006125f66dfa3295ecab93f4b4491fdb",
+  "builtAt": "2026-12-01T02:58:48.207Z",
   "validation": {
-    "at": "2026-11-29T17:05:24.636Z",
+    "releaseReady": true,
     "models": {
-      "tests": 375,
-      "pass": 375,
-      "fail": 0,
+      "passed": 389,
+      "failed": 0,
       "skipped": 0
     },
-    "contracts": {
-      "tests": 32,
-      "pass": 32,
-      "fail": 0,
-      "skipped": 0,
-      "includedInModels": true
-    },
-    "candidateChrome": {
-      "passed": 168,
+    "chrome": {
+      "total": 175,
+      "passed": 174,
       "failed": 0,
       "skipped": 1,
       "flaky": 0,
-      "originalCases": 162,
-      "newCases": 7
+      "originalCases": 169
     },
-    "productionAdmin": {
+    "compiledAdmin": {
       "passed": 4,
-      "failed": 0,
-      "skipped": 0
+      "failed": 0
     },
     "routes": [
       {
-        "label": "compiled-route",
+        "name": "compiled-route",
         "events": 20,
         "productionSheetWrites": 0,
-        "viewport": {
-          "width": 1440,
-          "height": 900
-        },
-        "maximumAdminFields": false
+        "runtime": {
+          "url": "http://127.0.0.1:53036/unfinished-tales-play/assets/runtime-CP6xVhSM.js",
+          "sha256": "5041cd80ff8d04aa086bff535cc55a577ecd0427334cd2392935035f204a8764",
+          "readOnlyObserver": true
+        }
       },
       {
-        "label": "compiled-max-route",
+        "name": "compiled-max-route",
         "events": 20,
         "productionSheetWrites": 0,
-        "viewport": {
-          "width": 320,
-          "height": 568
-        },
-        "maximumAdminFields": true
+        "runtime": {
+          "url": "http://127.0.0.1:53037/unfinished-tales-play/assets/runtime-CP6xVhSM.js",
+          "sha256": "5041cd80ff8d04aa086bff535cc55a577ecd0427334cd2392935035f204a8764",
+          "readOnlyObserver": true
+        }
       }
     ],
-    "buildFiles": 199,
-    "preservedArtAudioAndEngine": 183,
-    "webArtEntries": 182,
-    "newRegressions": 0,
-    "unclassifiedFailures": 0,
-    "releaseReady": true,
-    "productionWrites": 0,
-    "productionLogins": 0,
-    "liveReadOnly": {
-      "passed": true,
-      "bankVersion": "2408ee726722c6e8",
-      "questionCount": 8
-    },
+    "solver": [
+      {
+        "stage": 1,
+        "pieces": 12,
+        "minimumMoves": 14,
+        "solvable": true
+      },
+      {
+        "stage": 2,
+        "pieces": 13,
+        "minimumMoves": 22,
+        "solvable": true
+      }
+    ],
+    "backendUnchanged": true,
     "backendHashes": {
-      "apps-script/Code.gs": "4319466c48b013ff5c465b48ce564ba3369881f4a2a9e5c3c85d0946ab6f5c9b",
-      "apps-script/Questions.gs": "1ec9bd5428b00fd15468f0bf19c7bd2a51ba037718e461522b6071ea35f91da5",
-      "apps-script/Teacher.gs": "dc08f5ad3e8711db925d4bfee3142375dd9886e41e4264f599d5bb54405e9878"
+      "Code.gs": "4319466c48b013ff5c465b48ce564ba3369881f4a2a9e5c3c85d0946ab6f5c9b",
+      "Questions.gs": "1ec9bd5428b00fd15468f0bf19c7bd2a51ba037718e461522b6071ea35f91da5",
+      "Teacher.gs": "dc08f5ad3e8711db925d4bfee3142375dd9886e41e4264f599d5bb54405e9878"
     },
-    "sourceCommit": "dc3951704046df53884e4c8627bb6251d7a219bf"
+    "productionSheetWrites": 0
   },
   "files": [
     {
@@ -929,14 +918,14 @@
       "sha256": "ff609b25342963f32f1c706871905d0a0beacdfa0db050553f046b4422dc64ee"
     },
     {
-      "file": "assets/game-CqGSfkhz.css",
-      "bytes": 99552,
-      "sha256": "f89ddeb9d11fcd3d0d09b5847a76e5c3510b686bbd1bf5e68ce2179c57e88bf0"
+      "file": "assets/game-bEWUoSjD.js",
+      "bytes": 26744,
+      "sha256": "16eb599a49a6d5533e8a740d8c1d6a470bc3336ff7b1f486b041409ab15246ed"
     },
     {
-      "file": "assets/game-DZ-J0Ykp.js",
-      "bytes": 26744,
-      "sha256": "a4aa19634be42c903253abb73d35d06150d3d8b05a26242d27acad9900dd77db"
+      "file": "assets/game-CvlQIOJC.css",
+      "bytes": 107097,
+      "sha256": "494adda72fd669304139d56157ec6a609fbe4f93de88d6afc2f86288591831b3"
     },
     {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
@@ -984,9 +973,9 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-gKbgabqt.js",
-      "bytes": 350138,
-      "sha256": "55f845e64df83b400c777bc24d8827d8b527f4bdb2f610e0b1f2fa350dbd723b"
+      "file": "assets/runtime-CP6xVhSM.js",
+      "bytes": 365508,
+      "sha256": "5041cd80ff8d04aa086bff535cc55a577ecd0427334cd2392935035f204a8764"
     },
     {
       "file": "assets/storage_puzzle-uFt88fap.mp3",
@@ -1070,8 +1059,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 2242,
-      "sha256": "c9269c2bfa8f556051f7c16ad1e759dad919be0ce723e56b8e69971b31c32d96"
+      "bytes": 2294,
+      "sha256": "a932302cdea59033b4636b556f28ff6f6643cc008408df00a638a0985a892422"
     }
   ]
 }
