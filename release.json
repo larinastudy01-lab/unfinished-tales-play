@@ -1,61 +1,39 @@
 {
-  "version": "0.24.0",
-  "title": "First Floor Puzzle & Environment Overhaul",
-  "sourceCommit": "4c1c8e53006125f66dfa3295ecab93f4b4491fdb",
-  "builtAt": "2026-12-01T02:58:48.207Z",
+  "version": "0.24.1",
+  "title": "Automatic badges and witch keepsake ending",
+  "sourceCommit": "68c9bc52b8213aa1f443770c32136de95f5d7a8d",
+  "builtAt": "2026-12-01T14:50:15.660Z",
   "validation": {
     "releaseReady": true,
     "models": {
-      "passed": 389,
-      "failed": 0,
-      "skipped": 0
+      "passed": 393,
+      "failed": 0
     },
     "chrome": {
-      "total": 175,
-      "passed": 174,
+      "passed": 6,
       "failed": 0,
-      "skipped": 1,
-      "flaky": 0,
-      "originalCases": 169
-    },
-    "compiledAdmin": {
-      "passed": 4,
-      "failed": 0
+      "skipped": 0
     },
     "routes": [
       {
         "name": "compiled-route",
         "events": 20,
-        "productionSheetWrites": 0,
         "runtime": {
-          "url": "http://127.0.0.1:53036/unfinished-tales-play/assets/runtime-CP6xVhSM.js",
-          "sha256": "5041cd80ff8d04aa086bff535cc55a577ecd0427334cd2392935035f204a8764",
+          "url": "http://127.0.0.1:49196/unfinished-tales-play/assets/runtime-CGQ8tMcu.js",
+          "sha256": "82a1dbd9fe12acde5ec7f847066b460cde8641805ccded0c6edc305bf071c691",
           "readOnlyObserver": true
-        }
+        },
+        "keepsakeVerified": true
       },
       {
         "name": "compiled-max-route",
         "events": 20,
-        "productionSheetWrites": 0,
         "runtime": {
-          "url": "http://127.0.0.1:53037/unfinished-tales-play/assets/runtime-CP6xVhSM.js",
-          "sha256": "5041cd80ff8d04aa086bff535cc55a577ecd0427334cd2392935035f204a8764",
+          "url": "http://127.0.0.1:53157/unfinished-tales-play/assets/runtime-CGQ8tMcu.js",
+          "sha256": "82a1dbd9fe12acde5ec7f847066b460cde8641805ccded0c6edc305bf071c691",
           "readOnlyObserver": true
-        }
-      }
-    ],
-    "solver": [
-      {
-        "stage": 1,
-        "pieces": 12,
-        "minimumMoves": 14,
-        "solvable": true
-      },
-      {
-        "stage": 2,
-        "pieces": 13,
-        "minimumMoves": 22,
-        "solvable": true
+        },
+        "keepsakeVerified": true
       }
     ],
     "backendUnchanged": true,
@@ -63,6 +41,11 @@
       "Code.gs": "4319466c48b013ff5c465b48ce564ba3369881f4a2a9e5c3c85d0946ab6f5c9b",
       "Questions.gs": "1ec9bd5428b00fd15468f0bf19c7bd2a51ba037718e461522b6071ea35f91da5",
       "Teacher.gs": "dc08f5ad3e8711db925d4bfee3142375dd9886e41e4264f599d5bb54405e9878"
+    },
+    "originalSignature": {
+      "file": "assets/sign-Fqq3Fxhf.webp",
+      "bytes": 2877860,
+      "sha256": "25788b48695e88e9a529c1dd1e04d1e35e27ac148d6a5876a89150a0dab9050a"
     },
     "productionSheetWrites": 0
   },
@@ -918,14 +901,14 @@
       "sha256": "ff609b25342963f32f1c706871905d0a0beacdfa0db050553f046b4422dc64ee"
     },
     {
-      "file": "assets/game-bEWUoSjD.js",
-      "bytes": 26744,
-      "sha256": "16eb599a49a6d5533e8a740d8c1d6a470bc3336ff7b1f486b041409ab15246ed"
+      "file": "assets/game-BxXj5Trq.css",
+      "bytes": 109998,
+      "sha256": "3ecd3018631e9ee93055817e4c48ff1309ddbacfab09d9242cb3cc0a6d4ca9a9"
     },
     {
-      "file": "assets/game-CvlQIOJC.css",
-      "bytes": 107097,
-      "sha256": "494adda72fd669304139d56157ec6a609fbe4f93de88d6afc2f86288591831b3"
+      "file": "assets/game-DjLewKMW.js",
+      "bytes": 26744,
+      "sha256": "0a4a9dbbf6042c2a2a39fc1f46605363de95c781aa95eff4d98829bbb13a03a9"
     },
     {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
@@ -973,9 +956,14 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-CP6xVhSM.js",
-      "bytes": 365508,
-      "sha256": "5041cd80ff8d04aa086bff535cc55a577ecd0427334cd2392935035f204a8764"
+      "file": "assets/runtime-CGQ8tMcu.js",
+      "bytes": 368080,
+      "sha256": "82a1dbd9fe12acde5ec7f847066b460cde8641805ccded0c6edc305bf071c691"
+    },
+    {
+      "file": "assets/sign-Fqq3Fxhf.webp",
+      "bytes": 2877860,
+      "sha256": "25788b48695e88e9a529c1dd1e04d1e35e27ac148d6a5876a89150a0dab9050a"
     },
     {
       "file": "assets/storage_puzzle-uFt88fap.mp3",
@@ -1060,7 +1048,7 @@
     {
       "file": "index.html",
       "bytes": 2294,
-      "sha256": "a932302cdea59033b4636b556f28ff6f6643cc008408df00a638a0985a892422"
+      "sha256": "b5fa8933b3929d551ce30a8d049a5eb14e7be4c1b9237fcf2e93e83f246cddca"
     }
   ]
 }
