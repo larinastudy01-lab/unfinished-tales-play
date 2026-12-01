@@ -1,261 +1,37 @@
 {
-  "version": "0.24.2",
-  "title": "Second-floor hearts, answer entrances and chase failure fix",
-  "sourceCommit": "43a7c7c59290805029bca760c3e9030060acb9cd",
-  "builtAt": "2026-12-01T15:56:06.430Z",
+  "version": "0.24.3",
+  "title": "Original opening movie before the existing title and story",
+  "sourceCommit": "eece65b6a5078176f0ccc7ef5bda75c52d51fbaf",
+  "builtAt": "2026-12-01T16:23:26.172Z",
   "validation": {
     "releaseReady": true,
-    "models": {
-      "passed": 405,
-      "failed": 0
-    },
-    "keyboard": {
+    "chrome": {
       "passed": 10,
       "failed": 0,
-      "ordinaryInputsOnly": true,
-      "stateMutation": false,
-      "routes": [
-        {
-          "name": "all-gretel",
-          "health": 3,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q7",
-            "serial": 8,
-            "wanted": 2,
-            "correct": 2,
-            "healthBefore": 3,
-            "selected": 2,
-            "status": "correct",
-            "healthAfter": 3,
-            "remaining": 1.2639999999999985,
-            "groundedAtLock": true
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "all-hansel",
-          "health": 3,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q5",
-            "serial": 8,
-            "wanted": 2,
-            "correct": 2,
-            "healthBefore": 3,
-            "selected": 2,
-            "status": "correct",
-            "healthAfter": 3,
-            "remaining": 1.2639999999999985,
-            "groundedAtLock": true
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "wrong1-hansel",
-          "health": 2,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q6",
-            "serial": 8,
-            "wanted": 0,
-            "correct": 0,
-            "healthBefore": 2,
-            "selected": 0,
-            "status": "correct",
-            "healthAfter": 2,
-            "remaining": 1.2559999999999985,
-            "groundedAtLock": true
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "wrong2-gretel",
-          "health": 1,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q7",
-            "serial": 8,
-            "wanted": 2,
-            "correct": 2,
-            "healthBefore": 1,
-            "selected": 2,
-            "status": "correct",
-            "healthAfter": 1,
-            "remaining": 1.2639999999999985,
-            "groundedAtLock": true
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "upper-hansel",
-          "health": 2,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q5",
-            "serial": 8,
-            "wanted": 0,
-            "correct": 2,
-            "healthBefore": 3,
-            "selected": 0,
-            "status": "wrong",
-            "healthAfter": 2,
-            "remaining": 1.2639999999999985,
-            "groundedAtLock": true
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "middle-gretel",
-          "health": 2,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q8",
-            "serial": 8,
-            "wanted": 1,
-            "correct": 0,
-            "healthBefore": 3,
-            "selected": 1,
-            "status": "wrong",
-            "healthAfter": 2,
-            "remaining": 1.2639999999999985,
-            "groundedAtLock": true
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "lower-hansel",
-          "health": 3,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q1",
-            "serial": 8,
-            "wanted": 2,
-            "correct": 2,
-            "healthBefore": 3,
-            "selected": 2,
-            "status": "correct",
-            "healthAfter": 3,
-            "remaining": 1.2559999999999985,
-            "groundedAtLock": true
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "timeout-gretel",
-          "health": 2,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q8",
-            "serial": 8,
-            "wanted": null,
-            "correct": 0,
-            "healthBefore": 3,
-            "selected": null,
-            "status": "timeout",
-            "healthAfter": 2,
-            "remaining": 0,
-            "groundedAtLock": true
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "air-hansel",
-          "health": 3,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q8",
-            "serial": 8,
-            "wanted": 0,
-            "correct": 0,
-            "healthBefore": 3,
-            "selected": 0,
-            "status": "correct",
-            "healthAfter": 3,
-            "remaining": 1.2559999999999985,
-            "groundedAtLock": false
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        },
-        {
-          "name": "air-gretel",
-          "health": 3,
-          "answers": 8,
-          "final": {
-            "index": 7,
-            "id": "q4",
-            "serial": 8,
-            "wanted": 1,
-            "correct": 1,
-            "healthBefore": 3,
-            "selected": 1,
-            "status": "correct",
-            "healthAfter": 3,
-            "remaining": 1.2639999999999985,
-            "groundedAtLock": false
-          },
-          "runtime": {
-            "url": "http://127.0.0.1:64313/unfinished-tales-play/assets/runtime-u0z-oLNT.js",
-            "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97",
-            "readOnlyObserver": true
-          }
-        }
-      ]
+      "skipped": 0
     },
-    "oldThreeHeartDeathReproduced": true,
-    "devFailureReasonVerified": true,
-    "protectedSourceFiles": 783,
-    "firstFloorBadgesEndingAndBackendUnchanged": true,
-    "originalSignature": {
-      "file": "assets/sign-Fqq3Fxhf.webp",
-      "bytes": 2877860,
-      "sha256": "25788b48695e88e9a529c1dd1e04d1e35e27ac148d6a5876a89150a0dab9050a"
+    "audioAndInterfaceModels": {
+      "passed": 64,
+      "failed": 0
     },
+    "compiledStartupProfiles": {
+      "passed": 3,
+      "failed": 0,
+      "ordinaryInputsOnly": true
+    },
+    "naturalFullPlayback": true,
+    "originalAudioDecoded": true,
+    "movie": {
+      "source": "src/assest/movie.mp4",
+      "built": "assets/movie-Dctop9_X.mp4",
+      "bytes": 10459724,
+      "sha256": "b2f256ce54fcdb0dc27baab57777738e8e6f075f2b69c66acb658dbf91ff0969",
+      "originalBytesPreserved": true
+    },
+    "protectedSourceFiles": 784,
+    "unchangedBuiltFiles": 196,
+    "originalSetupLevelsBadgesEndingAndBackendUnchanged": true,
+    "pendingToolbarSizeChangeExcluded": true,
     "productionSheetWrites": 0
   },
   "files": [
@@ -1110,14 +886,14 @@
       "sha256": "ff609b25342963f32f1c706871905d0a0beacdfa0db050553f046b4422dc64ee"
     },
     {
-      "file": "assets/game-BxXj5Trq.css",
-      "bytes": 109998,
-      "sha256": "3ecd3018631e9ee93055817e4c48ff1309ddbacfab09d9242cb3cc0a6d4ca9a9"
+      "file": "assets/game-BIo2BlLG.js",
+      "bytes": 30484,
+      "sha256": "2e07f94162e9fe3f496cdb8f39b74da5cddd4978fb9ba5a20e4c360e8c579a73"
     },
     {
-      "file": "assets/game-COqR89yQ.js",
-      "bytes": 26744,
-      "sha256": "0f92d1582511607eba4d4b5af8b00cdcac60dd5f4ddb28183f8bd7cb37136d84"
+      "file": "assets/game-DhWt7hmw.css",
+      "bytes": 111639,
+      "sha256": "b8df659a65161e1082df43c3ec823b809bc7330786e4dbfec8da9d56beb1c342"
     },
     {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
@@ -1150,6 +926,11 @@
       "sha256": "db1d96e73780925eb83bf048ed5e227c322600c0759b66f476ffe25e529a6d52"
     },
     {
+      "file": "assets/movie-Dctop9_X.mp4",
+      "bytes": 10459724,
+      "sha256": "b2f256ce54fcdb0dc27baab57777738e8e6f075f2b69c66acb658dbf91ff0969"
+    },
+    {
       "file": "assets/opening_story-CuOIgpnm.mp3",
       "bytes": 1153193,
       "sha256": "0ae119f90991cdf21514f958e8de826edb411627c812484a6f1d619863c908c3"
@@ -1165,9 +946,9 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-u0z-oLNT.js",
-      "bytes": 371313,
-      "sha256": "3cc24aa2ca7f77683a2c4c3b87140b610758254de1466a0773805b65cd73ae97"
+      "file": "assets/runtime-BmDwvCb6.js",
+      "bytes": 371397,
+      "sha256": "ee41b8a5d55ebe76aad8c1d4945e2488c69460064c5277d4ecf9eb7eeb5443e9"
     },
     {
       "file": "assets/sign-Fqq3Fxhf.webp",
@@ -1256,8 +1037,8 @@
     },
     {
       "file": "index.html",
-      "bytes": 2294,
-      "sha256": "7ef18be0b21e63b71f4574cd47191b93497d5506ef798beecb3122e8b91402a4"
+      "bytes": 2315,
+      "sha256": "6d6539a3ddd37465bd095154b8f1951dd1baed9c71d5fb0dc0a6e78d336b1892"
     }
   ]
 }
