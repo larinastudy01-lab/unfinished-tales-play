@@ -1,7 +1,7 @@
 {
   "version": "0.24.7",
-  "sourceCommit": "76e67904701fe609a8e4e5cbfe9ed8f685c5a775",
-  "builtAt": "2026-12-02T18:11:16.014Z",
+  "sourceCommit": "da9e74b27849c3c9570a84f9c9ae190f15722c65",
+  "builtAt": "2026-12-02T18:26:56.878Z",
   "title": "Seventh trial entry: complete original ending from badges and the compartment",
   "validation": {
     "releaseReady": true,
@@ -11,6 +11,7 @@
     "trialDestinations": 7,
     "trialEntryComic": "10",
     "trialKeyGrantedAtEntry": false,
+    "trialThumbnailInline": true,
     "usesFormalEnding": true,
     "trialPosts": 0,
     "originalSavePreserved": true,
@@ -18,7 +19,7 @@
     "pauseReturnAvailable": true,
     "formalGameRulesUnchanged": true,
     "protectedFiles": 51,
-    "unchangedBuildFiles": 201,
+    "unchangedBuildFiles": 202,
     "viewports": [
       "1440x900",
       "768x1024",
@@ -30,9 +31,8 @@
     "mobileScope": "Chrome viewport and touch emulation; physical iOS Safari not tested"
   },
   "changedFiles": [
-    "assets/game-Dsq-onUc.css",
-    "assets/game-DWVOfAUO.js",
-    "assets/runtime-DNBccZpy.js",
+    "assets/game-BLiW-pl_.js",
+    "assets/runtime-DiUMlr7H.js",
     "index.html"
   ],
   "files": [
@@ -887,14 +887,14 @@
       "sha256": "ff609b25342963f32f1c706871905d0a0beacdfa0db050553f046b4422dc64ee"
     },
     {
+      "file": "assets/game-BLiW-pl_.js",
+      "bytes": 30484,
+      "sha256": "aa43b6c377624913129ba87b713a71ef587c04a52881dfba1b532c840a1ce79e"
+    },
+    {
       "file": "assets/game-Dsq-onUc.css",
       "bytes": 118977,
       "sha256": "6cd280cd55b01a2a6d29be66ac2bc1754c086b7ee7d3626e86ec5981b1480bdd"
-    },
-    {
-      "file": "assets/game-DWVOfAUO.js",
-      "bytes": 30484,
-      "sha256": "dd15ee142b321173c3b9682b9c9bc1d97285dc51a5a1d49566c0ed60f4f537c8"
     },
     {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
@@ -947,9 +947,9 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-DNBccZpy.js",
-      "bytes": 377335,
-      "sha256": "7d0b98c47d718aae095cf1b14fa68effae202ebe962a309f5e7f2dd5eaf4b786"
+      "file": "assets/runtime-DiUMlr7H.js",
+      "bytes": 392320,
+      "sha256": "3f93ab7d69dbdec03f8339f7697e88279e6612d6d6476daa8dbd747dc59e3df9"
     },
     {
       "file": "assets/sign-Fqq3Fxhf.webp",
@@ -1059,7 +1059,7 @@
     {
       "file": "index.html",
       "bytes": 2315,
-      "sha256": "3c0ded9e46290aa6f7cb9770836b9d1a2343434338693c1c6344e331083c64c1"
+      "sha256": "5e2c5a5a849f0ebf93d74238774601957e21cf045a0b9201ea063c32b0fdafef"
     }
   ]
 }
