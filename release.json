@@ -1,22 +1,44 @@
 {
-  "version": "0.24.4",
-  "sourceCommit": "b125ce9b82cd94555fa3b890c77d1b12c067d354",
-  "builtAt": "2026-12-01T16:51:03.697Z",
-  "title": "Shared menu and fullscreen sizing",
+  "version": "0.24.5",
+  "sourceCommit": "3b7b38c4fbbb843b42f7ac9d5390dfca67cac8ab",
+  "builtAt": "2026-12-02T17:04:44.558Z",
+  "title": "The three badges seal the witch inside the original storybook",
   "validation": {
     "releaseReady": true,
-    "viewportChecks": 7,
-    "buttons": {
-      "desktop": 60,
-      "mobile": 48,
-      "icon": 34,
-      "gap": 12,
-      "top": 12,
-      "right": 12
-    },
-    "quizHeadingUnchanged": true,
-    "gameplayBadgesEndingAudioAndBackendUnchanged": true,
-    "productionSheetWrites": 0
+    "models": 407,
+    "developmentChrome": 17,
+    "compiledChrome": 5,
+    "fullInputAdventures": 2,
+    "viewports": [
+      "1440x900",
+      "768x1024",
+      "393x852",
+      "320x568",
+      "844x390"
+    ],
+    "openingComicsRetired": [
+      "01",
+      "02",
+      "03"
+    ],
+    "preservedComics": [
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09",
+      "10",
+      "11",
+      "12"
+    ],
+    "movieReviewed": true,
+    "endingArtSource": "Original movie.mp4 frames and reversed 1.0–4.2 seconds",
+    "protectedFiles": 39,
+    "unchangedBuildFiles": 196,
+    "productionSheetWrites": 0,
+    "backendAndApiUnchanged": true,
+    "mobileScope": "Chrome viewport and touch emulation; physical iOS Safari not tested"
   },
   "files": [
     {
@@ -870,14 +892,14 @@
       "sha256": "ff609b25342963f32f1c706871905d0a0beacdfa0db050553f046b4422dc64ee"
     },
     {
-      "file": "assets/game-CYZY-eJ6.css",
-      "bytes": 112219,
-      "sha256": "41ff7f1339ebe4a3425d9c800d4e1ad66865bd66ca7fef5f9cc134a6e1bdac7c"
+      "file": "assets/game-BWXtlu91.js",
+      "bytes": 30484,
+      "sha256": "c7617a9a9c8ab6c49cc399ec282e55101d1352a89a6e7cc67e5f598dd3ae49fd"
     },
     {
-      "file": "assets/game-DrFzkKMH.js",
-      "bytes": 30484,
-      "sha256": "babd8644af106883822bf2b53151bf3a58bf46f6e3779f3a9e58acf602636eab"
+      "file": "assets/game-DbX8ObhE.css",
+      "bytes": 115286,
+      "sha256": "8d0e9d87ac30e907297539e4e834b5909b6beda5dc46bda25208894edb57158c"
     },
     {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
@@ -930,19 +952,29 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-DQxpQFLk.js",
-      "bytes": 371397,
-      "sha256": "b24150169f351a2ad0e9a16d4da053fe0eee729c34aeb7ddbaecd64f3aade9f6"
-    },
-    {
-      "file": "assets/sign-Fqq3Fxhf.webp",
-      "bytes": 2877860,
-      "sha256": "25788b48695e88e9a529c1dd1e04d1e35e27ac148d6a5876a89150a0dab9050a"
+      "file": "assets/runtime-Dpgeevnv.js",
+      "bytes": 374465,
+      "sha256": "ff3ffeb4c3d49e4d265ddd2d2a421cff80d1129888ed0fbecca9094c48f4e697"
     },
     {
       "file": "assets/storage_puzzle-uFt88fap.mp3",
       "bytes": 1281088,
       "sha256": "bc41ff36922f6fb2de24e502032ae20fb224df034fb8e96ba29cc29eb15d660d"
+    },
+    {
+      "file": "assets/storybook-close-DbmkPcDX.mp4",
+      "bytes": 1690693,
+      "sha256": "1c45d07e9af2168c2014a908eb181e700b906b1d23089e2deb7773e0067719dd"
+    },
+    {
+      "file": "assets/storybook-closed-HRtUJCe5.webp",
+      "bytes": 78660,
+      "sha256": "ce9a120512549c9afeb0aad4d4f64aceb0f3fefd023847df4014f8e17855ee1c"
+    },
+    {
+      "file": "assets/storybook-open-BxfDvUIw.webp",
+      "bytes": 107008,
+      "sha256": "37206a44f367122bbf3c11f97f5a1057590f7d8cd117675fb0ad744b91d98c61"
     },
     {
       "file": "assets/theme-C-L37ZZF.mp3",
@@ -1022,7 +1054,7 @@
     {
       "file": "index.html",
       "bytes": 2315,
-      "sha256": "1395233a835abbbf81268c872ca00131005e9caa4b5d84fa5a0458f143bb5886"
+      "sha256": "81fad530ac01dcbc0d44786a23b04fc46f79bbc99e195eaa0945c6aeb1338850"
     }
   ]
 }
