@@ -1,11 +1,11 @@
 {
-  "version": "0.24.5",
-  "sourceCommit": "3b7b38c4fbbb843b42f7ac9d5390dfca67cac8ab",
-  "builtAt": "2026-12-02T17:04:44.558Z",
-  "title": "The three badges seal the witch inside the original storybook",
+  "version": "0.24.6",
+  "sourceCommit": "c5863d0fae3f2e589a012509a6af3c2a3830e7e3",
+  "builtAt": "2026-12-02T17:34:47.832Z",
+  "title": "The guardian restores her storybook form; the original signature waits on the final page",
   "validation": {
     "releaseReady": true,
-    "models": 407,
+    "models": 408,
     "developmentChrome": 17,
     "compiledChrome": 5,
     "fullInputAdventures": 2,
@@ -33,9 +33,14 @@
       "12"
     ],
     "movieReviewed": true,
-    "endingArtSource": "Original movie.mp4 frames and reversed 1.0–4.2 seconds",
-    "protectedFiles": 39,
-    "unchangedBuildFiles": 196,
+    "endingArtSource": "Original movie.mp4 5.2-second spread, reversed 1.0-5.2 seconds and unmodified sign.webp",
+    "guardianRestored": true,
+    "originalSignaturePreserved": true,
+    "signatureInsideBookPage": true,
+    "lastPageWaitsForConfirmation": true,
+    "noEndingSkip": true,
+    "protectedFiles": 41,
+    "unchangedBuildFiles": 198,
     "productionSheetWrites": 0,
     "backendAndApiUnchanged": true,
     "mobileScope": "Chrome viewport and touch emulation; physical iOS Safari not tested"
@@ -892,14 +897,14 @@
       "sha256": "ff609b25342963f32f1c706871905d0a0beacdfa0db050553f046b4422dc64ee"
     },
     {
-      "file": "assets/game-BWXtlu91.js",
-      "bytes": 30484,
-      "sha256": "c7617a9a9c8ab6c49cc399ec282e55101d1352a89a6e7cc67e5f598dd3ae49fd"
+      "file": "assets/game-BxoWaZG7.css",
+      "bytes": 118891,
+      "sha256": "69640dd5cb49f58888038eec8f2102cfe6111e8efcd30aced6482ac31bd48372"
     },
     {
-      "file": "assets/game-DbX8ObhE.css",
-      "bytes": 115286,
-      "sha256": "8d0e9d87ac30e907297539e4e834b5909b6beda5dc46bda25208894edb57158c"
+      "file": "assets/game-DicWgcj9.js",
+      "bytes": 30484,
+      "sha256": "4f062fddc824399737603196c361673213db975e7793f2718968819da212014a"
     },
     {
       "file": "assets/hallway_exploration-Jvtyx2Nv.mp3",
@@ -952,9 +957,14 @@
       "sha256": "e1a69f3b80431bb175d76bc906dabd85cea55b826506185220181b00d8d05359"
     },
     {
-      "file": "assets/runtime-Dpgeevnv.js",
-      "bytes": 374465,
-      "sha256": "ff3ffeb4c3d49e4d265ddd2d2a421cff80d1129888ed0fbecca9094c48f4e697"
+      "file": "assets/runtime-C-VBJC4B.js",
+      "bytes": 376635,
+      "sha256": "9ef62fa75485c3043aa424038e51bd9133c285b91ce94a459fc3f236e8120f11"
+    },
+    {
+      "file": "assets/sign-Fqq3Fxhf.webp",
+      "bytes": 2877860,
+      "sha256": "25788b48695e88e9a529c1dd1e04d1e35e27ac148d6a5876a89150a0dab9050a"
     },
     {
       "file": "assets/storage_puzzle-uFt88fap.mp3",
@@ -962,14 +972,19 @@
       "sha256": "bc41ff36922f6fb2de24e502032ae20fb224df034fb8e96ba29cc29eb15d660d"
     },
     {
-      "file": "assets/storybook-close-DbmkPcDX.mp4",
-      "bytes": 1690693,
-      "sha256": "1c45d07e9af2168c2014a908eb181e700b906b1d23089e2deb7773e0067719dd"
-    },
-    {
       "file": "assets/storybook-closed-HRtUJCe5.webp",
       "bytes": 78660,
       "sha256": "ce9a120512549c9afeb0aad4d4f64aceb0f3fefd023847df4014f8e17855ee1c"
+    },
+    {
+      "file": "assets/storybook-guardian-close-DK0UFhtJ.mp4",
+      "bytes": 2308849,
+      "sha256": "a360f7a229332a7743ab50b3934fb760361343e8ce203cbd5858c98ca5b82b40"
+    },
+    {
+      "file": "assets/storybook-last-spread-BZPGc5JE.webp",
+      "bytes": 135474,
+      "sha256": "24a308163ee84ce3475e5f8c2b68ce3d240b7f832ba446f0d88acc8366a9cad9"
     },
     {
       "file": "assets/storybook-open-BxfDvUIw.webp",
@@ -1054,7 +1069,7 @@
     {
       "file": "index.html",
       "bytes": 2315,
-      "sha256": "81fad530ac01dcbc0d44786a23b04fc46f79bbc99e195eaa0945c6aeb1338850"
+      "sha256": "6b67890e04fd5426408815dcc43b17bd0787ab1f212b81257218ac6c93f2d7ff"
     }
   ]
 }
